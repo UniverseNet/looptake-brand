@@ -177,13 +177,16 @@ svg { display: block; }
   .launch-layout { gap: 28px; }
   .site-footer { padding-block: 13px; }
 }
+@media (max-width: 400px) {
+  .hero-actions { column-gap: 8px; }
+  .hero-actions .btn { padding-inline: 12px; gap: 8px; }
+}
 @media (max-width: 360px) {
   :root { --gutter: 16px; }
   .header-nav { gap: 11px; }
   .hero { padding-top: 25px; gap: 22px; }
   .desktop-break { display: none; }
-  .hero-actions { column-gap: 11px; }
-  .hero-actions .btn { padding-inline: 12px; }
+  .hero-actions .btn-orange svg { display: none; }
   .quiet-link { font-size: .82rem; }
   .brand { font-size: 1.28rem; }
 }
