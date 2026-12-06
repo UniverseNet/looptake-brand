@@ -88,12 +88,13 @@
 .guide-count-sheet { position: relative; padding: clamp(20px,3.2vw,47px); background: var(--g-lime); color: var(--g-ink); }
 .guide-count-sheet::after { content:""; position: absolute; top: 0; right: 0; width: 32px; height: 32px; background: linear-gradient(45deg,#bbd14b 0 49.5%,var(--g-ink) 50%); }
 .guide-sheet-meta, .guide-floor-top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid currentColor; padding-bottom: 11px; }
+.guide-sheet-meta { padding-right: 15px; }
 .guide-count-sheet h3 { margin: 19px 0 3px; font-size: clamp(1.38rem,2.27vw,2.1rem); line-height: 1.4; letter-spacing: -.06em; }
 .guide-count-sheet > p { font-size: .88rem; line-height: 1.6; }
 .guide .guide-cues { padding: 0; list-style: none; margin-top: 18px; }
 .guide-cues li { display: grid; grid-template-columns: 65px 1fr; align-items: center; gap: 14px; border-top: 1px solid rgb(20 20 18 / .42); padding: 9px 0; }
 .guide-cues li:last-child { padding-bottom: 0; }
-.guide-cues li > span { font: 800 clamp(1.55rem,2.5vw,2.2rem)/1 var(--g-display); letter-spacing: -.045em; }
+.guide-cues li > span { font: 750 clamp(1.12rem,1.9vw,1.58rem)/1.15 var(--g-mono); font-variant-numeric: tabular-nums; letter-spacing: 0; }
 .guide-cues li > div { font-size: .89rem; line-height: 1.6; }
 .guide-cues b { display: inline-block; font-weight: 820; margin-right: 8px; }
 .guide-formation { border: 1px solid var(--g-ink); color: var(--g-ink); background: #eeede4; }
@@ -102,7 +103,8 @@
 .guide-floor { display: block; width: 100%; height: auto; }
 .guide-formation figcaption { border-top: 1px solid var(--g-ink); padding: 11px 17px; font-size: .8rem; font-weight: 720; }
 .guide-formation figcaption span { display: inline-block; margin-left: 8px; font-size: .62rem; color: var(--g-muted); }
-.guide .guide-app-notes { margin-top: 20px; }
+.guide .guide-app-heading { margin-top: 24px; font-size: .92rem; line-height: 1.5; font-weight: 800; }
+.guide .guide-app-notes { margin-top: 8px; }
 .guide-app-notes > div { display: grid; grid-template-columns: minmax(68px,.26fr) 1fr; align-items: baseline; gap: 14px; padding: 12px 0; border-top: 1px solid var(--g-line); }
 .guide-app-notes dt { font-weight: 780; font-size: .97rem; }
 .guide-end { padding-block: clamp(38px,4.75vw,74px); border-top: 1px solid var(--g-ink); background: var(--g-lime); }

@@ -1,15 +1,32 @@
-/* Native radios and CSS handle display. Script adds spoken descriptions and
-   also updates visibility in browsers that cannot evaluate relational selectors. */
+/* Keep the stills and captions in step with the native controls. */
 (() => {
   const demo = document.querySelector(".lt-demo");
   if (!demo) return;
   const announcement = demo.querySelector("[data-lt-announcement]");
+  const selected = name => demo.querySelector('input[name="' + name + '"]:checked').value;
+  const selectTake = value => { demo.querySelector('input[name="lt-take"][value="' + value + '"]').checked = true; };
+  const saved = { dance: "both", guitar: "first" };
+  let previousTopic = selected("lt-topic");
+  if (previousTopic === "dance") selectTake("both");
+
   function update(announce) {
-    const topic = demo.querySelector('input[name="lt-topic"]:checked').value;
-    const take = demo.querySelector('input[name="lt-take"]:checked').value;
+    const topic = selected("lt-topic");
+    if (topic !== previousTopic) selectTake(saved[topic]);
+    if (topic === "guitar" && selected("lt-take") === "both") selectTake("first");
+    const take = selected("lt-take");
+    saved[topic] = take;
+    previousTopic = topic;
+    demo.dataset.view = take;
+    demo.dataset.topic = topic;
     for (const node of demo.querySelectorAll("[data-lt-topic], [data-lt-take]")) {
-      const value = node.hasAttribute("data-lt-topic") ? topic : take;
-      node.toggleAttribute("hidden", (node.dataset.ltTopic || node.dataset.ltTake) !== value);
+      const show = (!node.dataset.ltTopic || node.dataset.ltTopic === topic)
+        && (!node.dataset.ltTake || node.dataset.ltTake === take);
+      node.hidden = !show;
+      // SVG elements have no native hidden property.
+      node.toggleAttribute("hidden", !show);
+    }
+    for (const figure of demo.querySelectorAll("[data-photo-take]")) {
+      figure.hidden = take !== "both" && figure.dataset.photoTake !== take;
     }
     if (announce) {
       const title = demo.querySelector('h3[data-lt-topic="' + topic + '"]').textContent;
@@ -17,7 +34,9 @@
       announcement.textContent = title + ". " + caption;
     }
   }
-  demo.addEventListener("change", () => update(true));
+  demo.addEventListener("change", event => {
+    if (event.target.matches('input[name="lt-topic"], input[name="lt-take"]')) update(true);
+  });
   window.addEventListener("pageshow", () => update(false));
   update(false);
 })();

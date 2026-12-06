@@ -2,6 +2,7 @@
   const demoLink = document.querySelector("[data-qr-target]");
   const canonical = document.querySelector('link[rel="canonical"]');
   const inviteButton = document.querySelector("[data-copy-invite]");
+  const inviteMessage = document.querySelector("[data-invite-message]");
   const copyButton = document.querySelector("[data-copy-hub]");
   const shareButton = document.querySelector("[data-share-qr]");
   const inviteStatus = document.querySelector("[data-invite-status]");
@@ -26,17 +27,17 @@
     }
   }
 
-  if (inviteButton && inviteStatus && demoLink) {
+  if (inviteButton && inviteMessage && inviteStatus && demoLink) {
     inviteButton.hidden = false;
     inviteButton.addEventListener("click", () => {
-      const invite = msg("이번 후렴, 같이 맞춰볼래? 같은 여덟 박자를 두 번 찍고 마지막 포즈를 비교해 보자!", "Want to practice the chorus together? Let's record the same eight counts twice and compare our final pose.");
-      copyText(invite + "\n" + demoLink.dataset.qrTarget, inviteStatus, msg("초대 문구와 체험 링크를 복사했어요.", "Invitation and demo link copied."));
+      const invite = inviteMessage.textContent.trim();
+      copyText(invite + "\n" + demoLink.dataset.qrTarget, inviteStatus, msg("문구와 체험 링크를 복사했어요. 대화창에 붙여 넣으세요.", "Message and demo link copied. Paste them into your chat."));
     });
   }
 
   if (copyButton && kitStatus && canonical) {
     copyButton.hidden = false;
-    copyButton.addEventListener("click", () => copyText(canonical.href, kitStatus, msg("이 공유 페이지의 링크를 복사했어요.", "Share page link copied.")));
+    copyButton.addEventListener("click", () => copyText(canonical.href, kitStatus, msg("QR 파일을 받을 수 있는 이 페이지의 주소를 복사했어요.", "QR download page link copied.")));
   }
 
   // Prepare the file before a tap so the share sheet receives a user gesture.

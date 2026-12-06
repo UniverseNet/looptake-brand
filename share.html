@@ -18,9 +18,9 @@
   <title>크루 연습 초대장 · LoopTake Crew Pass</title>
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="stylesheet" href="./styles.css?v=dance1">
-  <link rel="stylesheet" href="./share.css?v=crew1">
-  <script src="./share.js?v=crew1" defer></script>
-  <script src="./language.js" defer></script>
+  <link rel="stylesheet" href="./share.css?v=frames2">
+  <script src="./share.js?v=frames2" defer></script>
+  <script src="./language.js?v=frames2" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -29,7 +29,7 @@
       <a class="brand" href="./index.html" aria-label="LoopTake 홈"><svg class="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><use href="./assets/ui.svg#mark"/></svg>LoopTake</a>
       <nav class="header-nav" aria-label="주 메뉴">
         <a href="./index.html#sessions">연습 세션</a>
-        <a href="./features.html">기능 가이드</a>
+        <a href="./features.html">연습 가이드</a>
         <a href="./share.html" aria-current="page">공유하기</a>
         <button type="button" id="lang-switch" aria-label="Switch to English" hidden>EN</button>
         <a class="header-cta" href="./index.html#demo">비교 체험 <svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a>
@@ -42,13 +42,17 @@
         <div class="invite-words">
           <p class="invite-kicker" lang="en"><i aria-hidden="true"></i> LOOPTAKE &nbsp;/&nbsp; CREW INVITE</p>
           <h1 id="share-title">이번 후렴,<br>같이 맞춰볼래?</h1>
-          <p class="invite-lead">챌린지를 함께 찍을 친구에게 연습 초대장을 보내세요. 같은 여덟 박자를 두 번 찍고, 마지막 포즈가 어디서 달라졌는지 함께 찾아봐요.</p>
+          <p class="invite-lead">아래 메시지를 같이 춤출 친구에게 보내세요. 링크를 열면 같은 댄서의 사진 두 장을 번갈아 보며 손과 팔꿈치 위치를 비교할 수 있어요.</p>
+          <figure class="invite-preview">
+            <figcaption>친구에게 보낼 문구</figcaption>
+            <blockquote data-invite-message>다음 연습 때 후렴 같이 찍을래? 두 번 찍어서 마지막 박에 둘 다 딱 멈췄는지 같이 보자!</blockquote>
+          </figure>
           <div class="invite-actions">
-            <button class="invite-btn invite-btn-solid" type="button" hidden data-copy-invite>초대 문구 복사 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 8.5h11v12h-11zM15.5 5V3.5h-12v13H5"/></svg></button>
-            <a class="invite-btn invite-btn-ghost" href="./index.html#demo" data-qr-target="https://universenet.github.io/looptake-site/#demo">이 기기에서 체험하기 <svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a>
+            <button class="invite-btn invite-btn-solid" type="button" hidden data-copy-invite>문구와 체험 링크 복사 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 8.5h11v12h-11zM15.5 5V3.5h-12v13H5"/></svg></button>
+            <a class="invite-btn invite-btn-ghost" href="./index.html#demo" data-qr-target="https://universenet.github.io/looptake-site/#demo">예시 먼저 보기 <svg aria-hidden="true"><use href="./assets/ui.svg#arrow"/></svg></a>
           </div>
           <div class="invite-status" role="status" aria-live="polite" data-invite-status></div>
-          <p class="invite-note">초대 문구에는 예시 체험 링크만 담겨요. 내 영상은 전송되지 않아요.</p>
+          <p class="invite-note">내 연습 영상은 함께 전송되지 않아요.</p>
         </div>
         <figure class="crew-pass" aria-labelledby="pass-caption">
           <div class="pass-edition" aria-hidden="true"><span>LOOPTAKE &nbsp;/&nbsp; PRACTICE DEPT.</span><span>LT—01</span></div>
@@ -75,7 +79,7 @@
           <a href="./assets/looptake-demo-qr.png" download="looptake-demo-qr.png"><span class="kit-file" lang="en">PNG</span><span class="kit-label">메신저용 QR 저장</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 17v4h16v-4"/></svg></a>
           <a href="./assets/looptake-demo-qr.svg" download="looptake-demo-qr.svg"><span class="kit-file" lang="en">SVG</span><span class="kit-label">인쇄용 QR 저장</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 17v4h16v-4"/></svg></a>
         </div>
-        <div class="kit-secondary"><button class="kit-mini" type="button" hidden data-copy-hub>이 페이지 링크 복사</button><button class="kit-mini" type="button" hidden data-share-qr>QR 이미지 공유</button></div>
+        <div class="kit-secondary"><button class="kit-mini" type="button" hidden data-copy-hub>QR 파일을 받을 페이지 주소 복사</button><button class="kit-mini" type="button" hidden data-share-qr>QR 이미지 공유</button></div>
         <div class="invite-status" role="status" aria-live="polite" data-share-status></div>
       </div>
     </section>
@@ -94,6 +98,6 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="./index.html" aria-label="LoopTake 홈"><svg class="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><use href="./assets/ui.svg#mark"/></svg>LoopTake</a><span lang="en">by VERA Studio</span></div><div class="footer-links"><a href="./index.html">브랜드 홈</a><a href="./features.html">기능 가이드</a><a href="#top">맨 위로 ↑</a></div></div></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="./index.html" aria-label="LoopTake 홈"><svg class="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><use href="./assets/ui.svg#mark"/></svg>LoopTake</a><span lang="en">by VERA Studio</span></div><div class="footer-links"><a href="./index.html">브랜드 홈</a><a href="./features.html">연습 가이드</a><a href="#top">맨 위로 ↑</a></div></div></footer>
 </body>
 </html>

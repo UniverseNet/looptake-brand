@@ -38,7 +38,10 @@ html[lang="en"] .invite-words h1 { letter-spacing: -.055em; }
   letter-spacing: -.025em;
 }
 .invite-lead { color: #cecec6; }
-.invite-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 28px; }
+.invite-preview { max-width: 30em; margin: 20px 0 0; padding: 3px 0 3px 16px; border-left: 2px solid var(--cs-lime); }
+.invite-preview figcaption { color: var(--cs-lime); font-size: .77rem; font-weight: 700; line-height: 1.4; }
+.invite-preview blockquote { margin: 5px 0 0; font-size: 1rem; line-height: 1.6; letter-spacing: -.02em; }
+.invite-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 22px; }
 .invite-btn {
   display: inline-flex;
   align-items: center;

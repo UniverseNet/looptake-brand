@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#141412">
-  <meta name="description" content="K-POP 후렴 8카운트부터 스트릿 크루의 대형 전환까지. LoopTake에서 나의 두 연습 영상을 번갈아 보며 동작과 타이밍을 비교해 보세요.">
+  <meta name="description" content="K-POP 후렴부터 크루 안무까지, 같은 구간을 두 번 찍고 LoopTake에서 비교해 보세요. 가입 없이 예시 사진이나 내 연습 영상으로 시작할 수 있어요.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="LoopTake — MOVE ON REPEAT.">
-  <meta property="og:description" content="K-POP 포인트 안무, 숏폼 댄스 챌린지, 스트릿 크루. 연습할 세션을 고르고 두 테이크를 비교하세요.">
-  <meta property="og:image" content="https://universenet.github.io/looptake-brand/assets/cover-social.jpg">
+  <meta property="og:description" content="후렴의 손끝, 둘이 맞추는 엔딩, 크루의 대형 전환. 오늘 연습할 동작을 고르고 두 장면을 비교해 보세요.">
+  <meta property="og:image" content="https://universenet.github.io/looptake-brand/assets/cover-social.jpg?v=frames2">
   <meta property="og:image:alt" content="서울 연습실에서 안무의 한 박을 맞추는 댄서들">
   <meta property="og:url" content="https://universenet.github.io/looptake-brand/">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; media-src blob:; base-uri 'none'; form-action 'none'">
@@ -18,12 +18,12 @@
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="preload" href="./assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./styles.css?v=dance1">
-  <link rel="stylesheet" href="./demo.css?v=dance1">
+  <link rel="stylesheet" href="./demo.css?v=frames2">
   <link rel="stylesheet" href="./local-compare.css?v=dance1">
-  <script src="./studio.js?v=dance1" defer></script>
-  <script src="./demo.js?v=dance1" defer></script>
+  <script src="./studio.js?v=frames2" defer></script>
+  <script src="./demo.js?v=frames2" defer></script>
   <script src="./local-compare.js?v=dance1" defer></script>
-  <script src="./language.js" defer></script>
+  <script src="./language.js?v=frames2" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -31,7 +31,7 @@
     <div class="header-inner wrap">
       <a class="brand" href="#top" aria-label="LoopTake 홈" aria-current="page"><svg class="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><use href="./assets/ui.svg#mark"/></svg>LoopTake</a>
       <nav class="header-nav" aria-label="주 메뉴">
-        <a href="#sessions">연습 세션</a><a href="./features.html">기능 가이드</a><a href="./share.html">공유하기</a>
+        <a href="#sessions">연습 세션</a><a href="./features.html">연습 가이드</a><a href="./share.html">공유하기</a>
         <button id="lang-switch" type="button" aria-label="Switch to English" hidden>EN</button>
         <a class="header-cta" href="#demo">비교 체험 <svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a>
       </nav>
@@ -44,11 +44,11 @@
         <div class="campaign-copy">
           <p class="cover-line" lang="en"><span>VOL. 01</span><i aria-hidden="true"></i> SEOUL DANCE EDITION</p>
           <h1 id="hero-title" lang="en"><span id="headline-top">MOVE ON</span><em id="headline-bottom">REPEAT.</em></h1>
-          <h2 id="hero-subtitle">좋아하는 안무를, 내 움직임으로.</h2>
-          <p id="hero-description">K-POP 후렴부터 크루 퍼포먼스까지.<br>두 번의 연습 영상을 번갈아 보며 달라진 한 박을 찾아보세요.</p>
+          <h2 id="hero-subtitle">좋아하는 후렴을 내 춤으로.</h2>
+          <p id="hero-description">같은 여덟 박을 두 번 찍어 번갈아 보세요.<br>손끝이 멈춘 높이도, 발이 닿는 순간도 보여요.</p>
           <div class="hero-actions">
             <a class="btn btn-acid" href="#demo"><svg aria-hidden="true" class="play-icon" viewBox="0 0 18 18"><path d="M4 2.8 15 9 4 15.2z" fill="currentColor"/></svg>안무 비교 체험</a>
-            <a class="hero-secondary" href="./share.html">QR로 공유 <svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a>
+            <a class="hero-secondary" href="./share.html">체험 링크 공유 <svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a>
           </div>
         </div>
         <div class="camera-slug" aria-hidden="true"><i></i><span>LT&nbsp; / &nbsp;STUDIO CAM</span></div>
@@ -66,22 +66,22 @@
     <div class="rhythm-band" aria-hidden="true"><div class="rhythm-inner"><span>K-POP CHOREO</span><i>✳</i><span>DANCE CHALLENGE</span><i>✳</i><span>STREET CREW</span><i>✳</i><span>COVER DANCE</span><i>✳</i><span>FREESTYLE</span><i>✳</i><span>K-POP CHOREO</span><i>✳</i><span>DANCE CHALLENGE</span><i>✳</i><span>STREET CREW</span><i>✳</i><span>COVER DANCE</span><i>✳</i></div></div>
     <section id="sessions" class="sessions wrap" aria-labelledby="sessions-title">
       <p class="eyebrow" lang="en"><i class="track-icon" aria-hidden="true"></i> THE PRACTICE INDEX</p>
-      <div class="section-head"><h2 id="sessions-title" lang="en">PICK YOUR SESSION<span>.</span></h2><p>오늘 연습할 장면을 골라 보세요.</p></div>
+      <div class="section-head"><h2 id="sessions-title" lang="en">PICK YOUR SESSION<span>.</span></h2><p>오늘은 누구와 어떤 동작을 연습하나요?</p></div>
       <div class="session-grid">
         <a class="session-card" href="./features.html#practice">
           <div class="session-image solo"><img src="./assets/dance-small.webp" width="530" height="663" alt="휴대폰 앞에서 후렴 안무를 연습하는 댄서" loading="lazy"><span class="session-tag">SESSION &nbsp;01</span></div>
           <div class="session-meta" lang="en"><span>K-POP CHOREO</span><span>SOLO</span></div>
-          <div class="session-name"><h3>후렴 8카운트</h3><b aria-hidden="true">↗</b></div><p>킬링 파트가 시작되는 박, 내 손끝은 어디에 있을까?</p>
+          <div class="session-name"><h3>후렴 8카운트</h3><b aria-hidden="true">↗</b></div><p>가장 좋아하는 동작에서 손끝이 멈추는 높이를 비교해요.</p>
         </a>
         <a class="session-card" href="./features.html#challenge">
           <div class="session-image "><img src="./assets/challenge-small.webp" width="860" height="484" alt="옥상에서 휴대폰 앞에 서서 같은 동작을 맞춰 보는 두 댄서" loading="lazy"><span class="session-tag">SESSION &nbsp;02</span></div>
           <div class="session-meta" lang="en"><span>DANCE CHALLENGE</span><span>DUO</span></div>
-          <div class="session-name"><h3>둘이 찍는 챌린지</h3><b aria-hidden="true">↗</b></div><p>둘이 나란히 춘 후렴, 엔딩 포즈가 같은 박에 멈췄을까?</p>
+          <div class="session-name"><h3>둘이 찍는 챌린지</h3><b aria-hidden="true">↗</b></div><p>여덟에 딱 멈추는 엔딩 포즈를 친구와 맞춰요.</p>
         </a>
         <a class="session-card" href="./features.html#community">
           <div class="session-image "><img src="./assets/crew-small.webp" width="860" height="484" alt="다리 아래에서 몸을 틀며 동작을 맞추는 다섯 명의 스트릿 댄서" loading="lazy"><span class="session-tag">SESSION &nbsp;03</span></div>
           <div class="session-meta" lang="en"><span>STREET CREW</span><span>TEAM</span></div>
-          <div class="session-name"><h3>크루 대형 전환</h3><b aria-hidden="true">↗</b></div><p>센터를 넘겨주는 순간, 모두의 발이 제자리를 찾았을까?</p>
+          <div class="session-name"><h3>크루 대형 전환</h3><b aria-hidden="true">↗</b></div><p>센터가 바뀔 때 옆 사람과의 간격을 살펴봐요.</p>
         </a>
       </div>
     </section>
@@ -89,9 +89,9 @@
       <div class="wrap lt-demo-layout">
         <div class="lt-demo-copy">
           <p class="lt-demo-kicker"><i class="track-icon" aria-hidden="true"></i> INTERACTIVE DEMO</p>
-          <h2 id="lt-demo-title"><span data-lt-topic="dance">같은 8카운트,<br>달라진 한 동작.</span><span data-lt-topic="guitar">같은 두 마디,<br>달라진 코드 전환.</span></h2>
-          <p class="lt-demo-intro" data-lt-topic="dance">한 번 춘 영상을 ‘테이크’라고 해요. 첫 테이크와 다음 테이크를 번갈아 보며 마지막 박에 손목이 어디에서 멈추는지 확인해 보세요.</p>
-          <p class="lt-demo-intro" data-lt-topic="guitar">같은 두 마디를 연주한 예시예요. 두 테이크를 번갈아 보며 C에서 G로 바뀌는 순간의 간격을 살펴보세요.</p>
+          <h2 id="lt-demo-title"><span data-lt-topic="dance">손은 눈가에,<br>팔꿈치는 어디에?</span><span data-lt-topic="guitar">같은 두 마디,<br>달라진 코드 전환.</span></h2>
+          <p class="lt-demo-intro" data-lt-topic="dance">두 사진에서 댄서의 손은 눈가에 있어요. 팔꿈치가 손보다 아래에 있을 때와 손 높이까지 올라왔을 때, 팔의 모양이 어떻게 달라지나요?</p>
+          <p class="lt-demo-intro" data-lt-topic="guitar">두 번의 연주를 파형으로 나타냈어요. C에서 G로 넘어갈 때 소리가 비는 구간을 비교해 보세요.</p>
           <fieldset class="lt-demo-topics">
             <legend>어떤 연습을 비교할까요?</legend>
             <div class="lt-demo-choices">
@@ -99,59 +99,33 @@
               <label><input type="radio" name="lt-topic" value="guitar"><span>기타</span></label>
             </div>
           </fieldset>
-          <p class="lt-demo-disclaimer">일러스트로 보는 연습 예시 · 가입 없이 체험</p>
-          <a class="local-entry" href="#my-videos" data-local-entry hidden>내 영상 두 개로 비교해 보기 <span aria-hidden="true">↓</span></a>
+          <p class="lt-demo-disclaimer" data-lt-topic="dance">한 영상에서 고른 두 장면이에요. <a href="https://www.pexels.com/video/man-using-hand-gestures-in-dance-moves-6332463/" rel="external">원본 영상 <span lang="en">· cottonbro studio</span></a></p>
+          <p class="lt-demo-disclaimer" data-lt-topic="guitar">소리 없이 파형으로 비교하는 예시예요.</p>
+          <a class="local-entry" href="#my-videos" data-local-entry hidden>내 연습 영상 비교하기 <span aria-hidden="true">↓</span></a>
         </div>
         <div class="lt-demo-console">
           <div class="lt-demo-bar">
             <div class="lt-demo-session">
               <span class="lt-demo-record-icon" aria-hidden="true"></span>
-              <h3 data-lt-topic="dance">턴을 마치는 마지막 박자</h3>
+              <h3 data-lt-topic="dance">팔꿈치를 들어 올리는 동작</h3>
               <h3 data-lt-topic="guitar">C에서 G로 넘어가는 두 마디</h3>
             </div>
-            <span class="lt-demo-stamp" aria-hidden="true"><span data-lt-take="first">TAKE 01</span><span data-lt-take="next">TAKE 02</span></span>
+            <span class="lt-demo-stamp" aria-hidden="true"><span data-lt-take="both">01 &nbsp;/&nbsp; 02</span><span data-lt-take="first">01</span><span data-lt-take="next">02</span></span>
           </div>
-          <div class="lt-demo-stage" aria-hidden="true">
+          <div class="lt-demo-stage">
             <span class="lt-demo-corner lt-demo-corner-a"></span><span class="lt-demo-corner lt-demo-corner-b"></span>
             <span class="lt-demo-corner lt-demo-corner-c"></span><span class="lt-demo-corner lt-demo-corner-d"></span>
-            <svg class="lt-demo-art" data-lt-topic="dance" viewBox="0 0 450 236" focusable="false">
-              <!-- Both drawings share the same camera angle, feet, torso and shoulder reference. -->
-              <ellipse cx="214" cy="219" rx="76" ry="4.5" fill="#172e2c"/>
-              <path d="M62 82H376" stroke="#87a39a" stroke-dasharray="3 5" fill="none"/>
-              <text x="69" y="75" class="lt-demo-svg-label">어깨 높이</text>
-              <g stroke-linejoin="round" stroke-linecap="round">
-                <!-- Back arm, relaxed leg and calf -->
-                <path d="M204 85Q195 83 188 90L164 116 133 109 126 103 122 105 127 113 119 110Q116 111 120 114L129 119Q133 122 139 121L164 129Q172 130 177 124L205 102Z" fill="#a5b6a8"/>
-                <path d="M199 129C193 140 189 152 184 165L164 202 173 211 206 174 221 151 219 134Z" fill="#7d9691"/>
-                <path d="M164 199L177 205 173 214 149 218 142 216Q143 212 149 210L157 206Z" fill="#e8e7d8"/>
-                <path d="M145 216Q153 218 173 212" stroke="#556a62" stroke-width="1.8" fill="none"/>
-                <!-- Weight-bearing leg, foot and waistband -->
-                <path d="M211 129L231 128Q237 135 235 149L228 176 235 205 223 210 211 180Q208 174 210 166L211 149 202 148 198 137Z" fill="#b4c2b3"/>
-                <path d="M229 147L219 173 225 191M196 157L205 151" stroke="#77918a" stroke-width="1.5" fill="none"/>
-                <path d="M222 204L235 202 239 208 251 212Q255 214 253 217L229 218Q224 217 222 213Z" fill="#f0eddd"/>
-                <path d="M230 215L251 215" stroke="#556a62" stroke-width="1.6"/>
-                <!-- Hair, neck and face in profile -->
-                <path d="M197 60Q179 51 167 66 161 75 151 74 159 83 172 78 184 73 190 66L201 65Z" fill="#728d80"/>
-                <path d="M199 66L198 79 214 86 219 78 216 64Z" fill="#cfac8c"/>
-                <path d="M191 51Q190 39 202 34 215 31 222 43L222 52 225 57 222 59Q221 69 214 72L204 70 196 61Z" fill="#e3bd9b"/>
-                <path d="M190 53Q187 43 194 36 201 28 213 32 223 34 224 43L216 46 213 51 204 51 203 61 197 64 190 59Z" fill="#536e64"/>
-                <path d="M190 50Q192 39 201 36" stroke="#91a497" stroke-width="2.2" fill="none"/>
-                <!-- Raised arm varies by take, chest and stance stay fixed. -->
-                <g data-lt-take="first">
-                  <path d="M221 79Q229 75 238 84L263 105 294 108 306 105Q310 104 311 107L307 110 316 108Q319 109 317 112L309 118Q305 121 298 120L260 119Q255 118 253 116L222 97Z" fill="#d9ff45"/>
-                  <circle cx="297" cy="114" r="9.5" fill="none" stroke="#e6ffab" stroke-width="1.4"/>
-                  <path d="M328 83V112M324 83H332M324 112H332" fill="none" stroke="#e6ffab" stroke-width="1.3"/>
-                </g>
-                <g data-lt-take="next">
-                  <path d="M221 79Q230 75 239 80L264 83 295 77 307 71Q311 70 312 73L308 77 317 73Q320 73 319 77L311 85Q307 89 300 89L263 97Q259 98 255 96L221 96Z" fill="#d9ff45"/>
-                  <circle cx="298" cy="83" r="9.5" fill="none" stroke="#e6ffab" stroke-width="1.4"/>
-                </g>
-                <path d="M197 76Q202 75 212 81L220 76Q229 76 237 83L231 98 225 95 227 108 236 128Q222 140 194 135L196 122 193 111 190 105 184 108 178 98 188 84Q191 79 197 76Z" fill="#eae9db"/>
-                <path d="M198 79Q205 88 215 81M195 123L203 130M226 108L218 101" stroke="#b1c0af" stroke-width="1.5" fill="none"/>
-                <path d="M194 134Q215 139 235 129" stroke="#6d8478" stroke-width="2.4" fill="none"/>
-              </g>
-            </svg>
-            <svg class="lt-demo-art" data-lt-topic="guitar" viewBox="0 0 450 236" focusable="false">
+            <div class="lt-photo-stage" data-lt-topic="dance">
+              <figure class="lt-photo-frame" data-photo-take="first">
+                <img src="./assets/practice-previous.webp" width="1200" height="780" loading="lazy" alt="노란 후드티를 입은 댄서가 양손을 눈가에 대고 팔꿈치를 아래로 향한 모습">
+                <figcaption><b aria-hidden="true">01</b> 이전 동작</figcaption>
+              </figure>
+              <figure class="lt-photo-frame" data-photo-take="next">
+                <img src="./assets/practice-current.webp" width="1200" height="780" loading="lazy" alt="같은 댄서가 양손을 눈가에 둔 채 팔꿈치를 손 높이까지 들어 올린 모습">
+                <figcaption><b aria-hidden="true">02</b> 지금 동작</figcaption>
+              </figure>
+            </div>
+            <svg class="lt-demo-art" aria-hidden="true" data-lt-topic="guitar" viewBox="0 0 450 236" focusable="false">
               <g fill="none" stroke="#648078" stroke-width="1">
                 <path d="M47 73V65H207V73M226 73V65H402V73M47 155H402" stroke-dasharray="3 4"/>
                 <path d="M216 54V180" stroke="#9bb0a4" stroke-dasharray="3 5"/>
@@ -173,13 +147,14 @@
           </div>
           <div class="lt-demo-controls">
             <fieldset class="lt-demo-selector">
-              <legend class="lt-demo-sr">비교할 연습 기록</legend>
+              <legend class="lt-demo-sr">비교할 장면 선택</legend>
               <div class="lt-demo-takes">
-                <label><input type="radio" name="lt-take" value="first" checked><span><i aria-hidden="true">01</i>첫 기록</span></label>
-                <label><input type="radio" name="lt-take" value="next"><span><i aria-hidden="true">02</i>다음 기록</span></label>
+                <label data-lt-topic="dance" hidden><input type="radio" name="lt-take" value="both"><span>나란히 보기</span></label>
+                <label><input type="radio" name="lt-take" value="first" checked><span><i aria-hidden="true">01</i><span data-lt-topic="dance">이전 동작</span><span data-lt-topic="guitar">첫 연주</span></span></label>
+                <label><input type="radio" name="lt-take" value="next"><span><i aria-hidden="true">02</i><span data-lt-topic="dance">지금 동작</span><span data-lt-topic="guitar">다음 연주</span></span></label>
               </div>
             </fieldset>
-            <p class="lt-demo-caption" data-lt-topic="dance"><span data-lt-take="first">턴이 끝난 박자에 손목이 어깨 아래에 있어요.</span><span data-lt-take="next">같은 박자에 손목이 어깨 높이까지 올라왔어요.</span></p>
+            <p class="lt-demo-caption" data-lt-topic="dance"><span data-lt-take="both">양손은 비슷한 위치에 있지만, 오른쪽 사진에서는 팔꿈치가 높아졌어요.</span><span data-lt-take="first">팔꿈치가 손보다 낮아 양팔이 아래로 꺾여 있어요.</span><span data-lt-take="next">팔꿈치가 양옆으로 올라와 손과 비슷한 높이에 있어요.</span></p>
             <p class="lt-demo-caption" data-lt-topic="guitar"><span data-lt-take="first">C에서 G로 바꿀 때 소리가 잠깐 비어요.</span><span data-lt-take="next">두 코드 사이에 소리가 비는 구간이 짧아졌어요.</span></p>
           </div>
           <p class="lt-demo-sr" data-lt-announcement aria-live="polite" aria-atomic="true"></p>
@@ -193,7 +168,7 @@
           </summary>
           <div class="lc-body">
             <div class="lc-files">
-              <p class="lc-instructions">휴대폰이나 컴퓨터에 있는 같은 구간의 연습 영상을 골라 보세요. 한 개만 골라도 재생할 수 있어요.</p>
+              <p class="lc-instructions">같은 구간을 찍은 영상 두 개를 골라 주세요. 하나만 골라도 바로 재생할 수 있어요.</p>
               <div class="lc-upload">
                 <input id="lc-first-file" type="file" accept="video/*" data-lc-file="0" aria-describedby="lc-first-name">
                 <label for="lc-first-file"><strong>첫 기록</strong><span>영상 선택</span></label>
@@ -204,7 +179,7 @@
                 <label for="lc-next-file"><strong>다음 기록</strong><span>영상 선택</span></label>
                 <p id="lc-next-name" data-lc-name="1">선택한 영상 없음</p>
               </div>
-              <p class="lc-privacy">영상은 이 기기에서만 열려요. 서버로 전송하거나 사이트에 저장하지 않으며, 창을 접으면 선택이 비워져요.</p>
+              <p class="lc-privacy">영상은 이 기기에서만 재생돼요. 서버에 전송하거나 저장하지 않아요. 이 영역을 접으면 선택한 영상이 목록에서 지워져요.</p>
             </div>
             <div class="lc-preview">
               <div class="lc-screen">
@@ -224,23 +199,23 @@
     </section>
     <aside class="culture-note" aria-labelledby="culture-title">
       <div class="wrap culture-inner">
-        <div class="culture-heading"><p class="eyebrow" lang="en"><i class="track-icon" aria-hidden="true"></i> CULTURE NOTES</p><h2 id="culture-title">센터가 바뀌는<br>네 박을 보세요.</h2></div>
-        <div class="culture-text"><p>스우파와 스맨파에서 눈에 들어온 크루가 있나요? 한 명이 센터를 비울 때 옆 댄서들이 어디로 움직이는지 따라가 보세요. 우리 팀의 커버 영상을 다시 볼 때도 대형이 전환되는 네 박부터 살펴보세요.</p>
+        <div class="culture-heading"><p class="eyebrow" lang="en"><i class="track-icon" aria-hidden="true"></i> CULTURE NOTES</p><h2 id="culture-title">센터가 바뀔 때,<br>누구를 보나요?</h2></div>
+        <div class="culture-text"><p>스우파와 스맨파에서 좋아하는 크루의 무대를 떠올려 보세요. 한 댄서가 센터를 비울 때 옆 사람은 어디로 움직이나요? 우리 팀 영상에서도 대형이 바뀌는 네 박만 떼어 보면, 서로의 자리를 어떻게 채우는지 보여요.</p>
           <div class="culture-links"><a href="https://www.cjenm.com/en/featured-contents/street-woman-fighter/">스우파 공식 소개 <span aria-hidden="true">↗</span></a><a href="https://www.cjenm.com/en/featured-contents/street-man-fighter/">스맨파 공식 소개 <span aria-hidden="true">↗</span></a></div>
         </div>
       </div>
     </aside>
     <section class="launch" id="launch" aria-labelledby="launch-title" tabindex="-1">
       <div class="wrap launch-layout">
-        <div><p class="eyebrow"><i class="track-icon" aria-hidden="true"></i> BEFORE YOU START</p><h2 id="launch-title">연습실 FAQ.</h2><p class="launch-copy">LoopTake 앱은 출시 준비 중입니다.<br>웹에서는 지금 바로 두 테이크를 비교할 수 있어요.</p><a class="btn btn-dark" href="#demo">비교 체험하기 <svg aria-hidden="true"><use href="./assets/ui.svg#arrow"/></svg></a></div>
+        <div><p class="eyebrow"><i class="track-icon" aria-hidden="true"></i> BEFORE YOU START</p><h2 id="launch-title">시작하기 전에</h2><p class="launch-copy">LoopTake 앱은 출시를 준비하고 있어요.<br>웹에서는 지금도 예시를 보거나 내 영상 두 개를 비교할 수 있어요.</p><a class="btn btn-dark" href="#demo">비교 체험하기 <svg aria-hidden="true"><use href="./assets/ui.svg#arrow"/></svg></a></div>
         <div class="faq">
-          <details open><summary>앱에서 지난 연습을 어떻게 이어가나요?</summary><p>‘내 성장’에서 ‘이어서 기록’을 누르면 지난 연습 정보를 불러와요. 두 번째 영상까지 담으면 ‘변화 비교’에서 두 기록을 번갈아 보고, 빠른 동작은 절반 속도로 천천히 살펴볼 수 있어요.</p></details>
-          <details><summary>내 연습이 다른 사람에게 보이나요?</summary><p>이 사이트에서 비교하는 영상은 기기 안에서만 재생돼요. 앱에서도 첫 연습은 ‘나만 보기’로 시작하고, 기록을 올릴 때 크루 공개나 전체 공개를 직접 선택할 수 있어요.</p></details>
-          <details><summary>지금 앱을 설치할 수 있나요?</summary><p>아직 정식 출시 전이라 스토어 다운로드 링크는 제공하지 않아요. 이 사이트에서는 가입이나 영상 업로드 없이 준비된 예시를 비교해 볼 수 있어요.</p></details>
+          <details open><summary>앱에서 지난 연습을 어떻게 이어가나요?</summary><p>출시 예정인 앱에서는 ‘내 성장’에서 지난 연습을 이어갈 수 있어요. 같은 구간을 한 번 더 찍으면 두 영상을 번갈아 보고, 빠른 동작은 절반 속도로 살펴볼 수 있어요.</p></details>
+          <details><summary>내 영상도 친구에게 공유되나요?</summary><p>내가 고른 영상은 이 기기에서만 재생돼요. 친구에게 링크나 QR을 보내면 친구는 예시 화면을 보게 돼요. 내 영상은 함께 전송되지 않아요.</p></details>
+          <details><summary>지금 앱을 설치할 수 있나요?</summary><p>앱은 아직 설치할 수 없어요. 그동안 이 사이트에서 안무 예시를 보거나, 휴대폰에 있는 연습 영상 두 개를 열어 비교해 보세요.</p></details>
         </div>
       </div>
     </section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="#top" aria-label="LoopTake 홈"><svg class="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><use href="./assets/ui.svg#mark"/></svg>LoopTake</a><span>by VERA Studio</span></div><div class="footer-links"><a href="./share.html">QR · 체험 링크</a><a href="#launch">출시 안내</a><a href="#top">맨 위로 ↑</a></div></div><div class="wrap production-credit">캠페인 사진은 AI로 제작한 연출 이미지입니다.</div></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="#top" aria-label="LoopTake 홈"><svg class="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><use href="./assets/ui.svg#mark"/></svg>LoopTake</a><span>by VERA Studio</span></div><div class="footer-links"><a href="./share.html">QR · 체험 링크</a><a href="#launch">출시 안내</a><a href="#top">맨 위로 ↑</a></div></div><div class="wrap production-credit">캠페인 사진은 AI로 제작했습니다. 안무 비교 예시는 실제 촬영 영상에서 가져왔습니다.</div></footer>
 </body>
 </html>

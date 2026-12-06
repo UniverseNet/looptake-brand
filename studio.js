@@ -4,9 +4,9 @@
   if (!root) return;
   const get = id => document.getElementById(id);
   const slides = [
-    {img:"cover",w:1983,head:["MOVE ON","REPEAT."],tag:"K-POP CHOREO",alt:"흑백 연습실에서 팔을 들어 안무의 한 박을 잡은 댄서와 뒤에서 합을 맞추는 크루",title:"좋아하는 안무를, 내 움직임으로.",lines:["K-POP 후렴부터 크루 퍼포먼스까지.","두 번의 연습 영상을 번갈아 보며 달라진 한 박을 찾아보세요."]},
-    {img:"challenge",w:1672,head:["CATCH THE","HOOK."],tag:"DANCE CHALLENGE",alt:"노을이 지는 옥상에서 휴대폰 카메라를 향해 후렴을 추는 두 친구",title:"둘이 추는 후렴, 멈추는 박도 함께.",lines:["같은 후렴을 두 번 찍어 보세요.","첫 동작부터 마지막 포즈까지, 둘의 타이밍을 맞춰 봐요."]},
-    {img:"crew",w:1672,head:["MOVE AS","ONE."],tag:"STREET CREW",alt:"다리 아래 콘크리트 바닥에서 한 방향으로 몸을 트는 스트릿 댄스 크루",title:"센터가 바뀌는 순간까지, 한 팀으로.",lines:["대형이 바뀌는 네 박을 골라 보세요.","착지한 발과 멤버 사이의 간격을 두 테이크에서 짚어 봐요."]}
+    {img:"cover",w:1983,head:["MOVE ON","REPEAT."],tag:"K-POP CHOREO",alt:"흑백 연습실에서 팔을 들어 안무의 한 박을 잡은 댄서와 뒤에서 합을 맞추는 크루",title:"좋아하는 후렴을 내 춤으로.",lines:["같은 여덟 박을 두 번 찍어 번갈아 보세요.","손끝이 멈춘 높이도, 발이 닿는 순간도 보여요."]},
+    {img:"challenge",w:1672,head:["CATCH THE","HOOK."],tag:"DANCE CHALLENGE",alt:"노을이 지는 옥상에서 휴대폰 카메라를 향해 후렴을 추는 두 친구",title:"둘이 추는 후렴은 엔딩까지 함께.",lines:["카메라 한 대에 두 사람을 담아 보세요.","마지막 포즈를 같은 박에 잡았는지 확인해요."]},
+    {img:"crew",w:1672,head:["MOVE AS","ONE."],tag:"STREET CREW",alt:"다리 아래 콘크리트 바닥에서 한 방향으로 몸을 트는 스트릿 댄스 크루",title:"자리는 바뀌어도 박자는 함께.",lines:["센터가 바뀌는 네 박만 다시 보세요.","누가 먼저 발을 딛는지, 멤버 사이가 얼마나 벌어지는지 보여요."]}
   ];
   let i = 0;
   function change(step) {
