@@ -38,3 +38,4 @@
 }
 @media (max-width: 800px) { .lc-body { grid-template-columns: minmax(0,1fr); gap: 17px; } }
 @media (forced-colors: active) { .lc-playback [aria-pressed="true"] { outline: 2px solid Highlight; } }
+.lc-panel{border-color:#a6ab99}.lc-summary{color:var(--ink)}.lc-screen{background:#252820;border-radius:4px}.lc-playback [aria-pressed="true"]{background:var(--ink)}

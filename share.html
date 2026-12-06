@@ -4,84 +4,96 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#f8f7f2">
-  <meta name="description" content="LoopTake 연습 비교 체험을 QR 이미지로 공유하세요. 메신저용 PNG와 인쇄용 SVG, 예시와 내 영상 비교 링크를 한곳에 모았어요.">
+  <meta name="theme-color" content="#141412">
+  <meta name="description" content="같은 후렴 여덟 박자를 연습할 친구에게 LoopTake 초대 문구나 체험 QR을 보내세요. 연습실에 붙일 인쇄용 QR도 받을 수 있어요.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
-  <meta property="og:title" content="LoopTake · 체험 QR과 바로가기">
-  <meta property="og:description" content="춤과 기타 연습을 비교하는 예시를 열고, QR을 내려받아 친구에게 공유해 보세요.">
+  <meta property="og:title" content="LoopTake Crew Pass · 크루 연습 초대장">
+  <meta property="og:description" content="이번 후렴, 같이 맞춰볼래? 댄스 챌린지를 함께 준비하는 친구에게 연습 비교 체험을 보내세요.">
   <meta property="og:url" content="https://universenet.github.io/looptake-brand/share.html">
   <meta property="og:image" content="https://universenet.github.io/looptake-brand/assets/looptake-demo-qr.png">
-  <meta property="og:image:alt" content="LoopTake의 예시 비교 체험으로 연결되는 QR 코드">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta property="og:image:alt" content="LoopTake 예시 비교로 연결되는 QR 코드">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; script-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <link rel="canonical" href="https://universenet.github.io/looptake-brand/share.html">
-  <title>체험 QR과 바로가기 · LoopTake</title>
+  <title>크루 연습 초대장 · LoopTake Crew Pass</title>
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
-  <link rel="stylesheet" href="./styles.css?v=studio1">
-  <link rel="stylesheet" href="./share.css?v=share1">
-  <script src="./share.js?v=share1" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=dance1">
+  <link rel="stylesheet" href="./share.css?v=crew1">
+  <script src="./share.js?v=crew1" defer></script>
+  <script src="./language.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <header class="site-header">
     <div class="header-inner wrap">
-      <a class="brand" href="./" aria-label="LoopTake 홈"><svg class="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><use href="./assets/ui.svg#mark"/></svg>LoopTake</a>
+      <a class="brand" href="./index.html" aria-label="LoopTake 홈"><svg class="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><use href="./assets/ui.svg#mark"/></svg>LoopTake</a>
       <nav class="header-nav" aria-label="주 메뉴">
-        <a href="./features.html">기능 소개</a>
-        <a class="header-cta" href="./#demo">비교 체험 <svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a>
+        <a href="./index.html#sessions">연습 세션</a>
+        <a href="./features.html">기능 가이드</a>
+        <a href="./share.html" aria-current="page">공유하기</a>
+        <button type="button" id="lang-switch" aria-label="Switch to English" hidden>EN</button>
+        <a class="header-cta" href="./index.html#demo">비교 체험 <svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a>
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1">
-    <section class="share-top wrap" aria-labelledby="share-title">
-      <div class="share-heading">
-        <p class="eyebrow"><span aria-hidden="true">LT</span><b lang="en">SHARE KIT</b></p>
-        <h1 id="share-title">연습 비교 체험,<br>QR로 공유해요<span class="type-dot">.</span></h1>
-        <p class="share-intro">카메라로 QR을 비추면 LoopTake의 댄스·기타 예시 비교가 열려요. 지금 보고 있는 휴대폰에서는 아래 링크를 누르세요.</p>
-        <a class="btn btn-orange" href="https://universenet.github.io/looptake-site/#demo">이 기기에서 체험하기 <svg aria-hidden="true"><use href="./assets/ui.svg#arrow"/></svg></a>
-      </div>
-      <div class="share-downloads">
-        <h2>QR 이미지 받기</h2>
-        <div class="share-download-row">
-          <a href="./assets/looptake-demo-qr.png" download="looptake-demo-qr.png"><span class="share-file-tag" lang="en">PNG</span><span>메신저·SNS용</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-4-4 4 4 4-4M5 16v4h14v-4"/></svg></a>
-          <a href="./assets/looptake-demo-qr.svg" download="looptake-demo-qr.svg"><span class="share-file-tag" lang="en">SVG</span><span>인쇄·확대용</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-4-4 4 4 4-4M5 16v4h14v-4"/></svg></a>
+  <main id="main" class="crew-share" tabindex="-1">
+    <section class="invite-hero" aria-labelledby="share-title">
+      <div class="wrap invite-layout">
+        <div class="invite-words">
+          <p class="invite-kicker" lang="en"><i aria-hidden="true"></i> LOOPTAKE &nbsp;/&nbsp; CREW INVITE</p>
+          <h1 id="share-title">이번 후렴,<br>같이 맞춰볼래?</h1>
+          <p class="invite-lead">챌린지를 함께 찍을 친구에게 연습 초대장을 보내세요. 같은 여덟 박자를 두 번 찍고, 마지막 포즈가 어디서 달라졌는지 함께 찾아봐요.</p>
+          <div class="invite-actions">
+            <button class="invite-btn invite-btn-solid" type="button" hidden data-copy-invite>초대 문구 복사 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 8.5h11v12h-11zM15.5 5V3.5h-12v13H5"/></svg></button>
+            <a class="invite-btn invite-btn-ghost" href="./index.html#demo" data-qr-target="https://universenet.github.io/looptake-site/#demo">이 기기에서 체험하기 <svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a>
+          </div>
+          <div class="invite-status" role="status" aria-live="polite" data-invite-status></div>
+          <p class="invite-note">초대 문구에는 예시 체험 링크만 담겨요. 내 영상은 전송되지 않아요.</p>
         </div>
-        <p>휴대폰에서 파일이 열리면 이미지를 길게 눌러 저장하거나 브라우저의 공유 메뉴를 이용하세요.</p>
+        <figure class="crew-pass" aria-labelledby="pass-caption">
+          <div class="pass-edition" aria-hidden="true"><span>LOOPTAKE &nbsp;/&nbsp; PRACTICE DEPT.</span><span>LT—01</span></div>
+          <div class="pass-heading" aria-hidden="true">
+            <strong lang="en">CREW<br>PASS</strong>
+            <svg viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="10"><ellipse cx="60" cy="60" rx="22" ry="52" transform="rotate(45 60 60)"/><ellipse cx="60" cy="60" rx="22" ry="52" transform="rotate(135 60 60)"/></g></svg>
+          </div>
+          <div class="pass-body">
+            <div class="pass-scan"><img src="./assets/looptake-demo-qr.png" width="450" height="450" fetchpriority="high" alt="카메라로 스캔하면 예시 체험이 열리는 QR 코드"></div>
+            <div class="pass-details"><span lang="en">ADMIT</span><b lang="en">YOUR<br>CREW</b><span lang="en">SESSION</span><b class="pass-session" lang="en">8 COUNTS</b></div>
+          </div>
+          <figcaption id="pass-caption"><span>카메라로 비추면 비교 체험이 열려요.</span><span aria-hidden="true">↗</span></figcaption>
+        </figure>
       </div>
-      <figure class="share-poster">
-        <div class="share-poster-meta" aria-hidden="true"><b>LT <i>/</i> STUDIO</b><span>SCAN TO TRY <i>●</i></span></div>
-        <div class="share-qr-frame"><img src="./assets/looptake-demo-qr.png" width="450" height="450" fetchpriority="high" alt="LoopTake 예시 비교로 연결되는 QR 코드. 이 기기에서는 체험하기 링크로 열 수 있어요."></div>
-        <figcaption><span>연습 비교 체험</span><span lang="en" aria-hidden="true">LOOPTAKE&nbsp; / &nbsp;01</span></figcaption>
-      </figure>
     </section>
-
-    <section id="links" class="share-directory" aria-labelledby="links-title" tabindex="-1">
-      <div class="wrap share-directory-grid">
-        <div class="share-directory-heading">
-          <p class="eyebrow"><span aria-hidden="true">01</span><b lang="en">DIRECT LINKS</b></p>
-          <h2 id="links-title">체험 바로가기<span class="type-dot">.</span></h2>
-          <p>샘플로 감을 잡거나 내 연습 영상 두 개를 직접 비교해 보세요.</p>
+    <section class="share-kit wrap" aria-labelledby="kit-title">
+      <div class="kit-heading">
+        <p class="invite-kicker" lang="en"><i aria-hidden="true"></i> 01 &nbsp;/&nbsp; SHARE KIT</p>
+        <h2 id="kit-title">연습실에 붙일 QR</h2>
+        <p>단톡방에는 PNG를 보내고, 거울 옆에 붙일 포스터에는 선명하게 확대되는 SVG를 사용하세요.</p>
+      </div>
+      <div class="kit-tools">
+        <div class="kit-downloads">
+          <a href="./assets/looptake-demo-qr.png" download="looptake-demo-qr.png"><span class="kit-file" lang="en">PNG</span><span class="kit-label">메신저용 QR 저장</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 17v4h16v-4"/></svg></a>
+          <a href="./assets/looptake-demo-qr.svg" download="looptake-demo-qr.svg"><span class="kit-file" lang="en">SVG</span><span class="kit-label">인쇄용 QR 저장</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 17v4h16v-4"/></svg></a>
         </div>
-        <ul class="share-links">
-          <li><a href="https://looptake-studio.k2aizer.chatgpt.site/#demo"><div><span class="share-link-source" lang="en">CHATGPT SITES</span><h3>예시로 비교하기</h3><p>댄스와 기타 예시에서 두 테이크의 차이를 확인해요.</p></div><svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a></li>
-          <li><a href="https://looptake-studio.k2aizer.chatgpt.site/#my-videos"><div><span class="share-link-source" lang="en">CHATGPT SITES</span><h3>내 영상 두 개로 비교하기</h3><p>이 기기에 있는 이전 연습과 최근 연습을 골라요.</p></div><svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a></li>
-          <li><a href="https://universenet.github.io/looptake-brand/#demo"><div><span class="share-link-source" lang="en">LOOPTAKE BRAND SITE</span><h3>브랜드 사이트에서 예시 보기</h3><p>이 사이트에서도 가입 없이 비교를 체험할 수 있어요.</p></div><svg aria-hidden="true"><use href="./assets/ui.svg#arrow"/></svg></a></li>
+        <div class="kit-secondary"><button class="kit-mini" type="button" hidden data-copy-hub>이 페이지 링크 복사</button><button class="kit-mini" type="button" hidden data-share-qr>QR 이미지 공유</button></div>
+        <div class="invite-status" role="status" aria-live="polite" data-share-status></div>
+      </div>
+    </section>
+    <section id="links" class="share-directory" aria-labelledby="links-title" tabindex="-1">
+      <div class="wrap directory-grid">
+        <div class="kit-heading">
+          <p class="invite-kicker" lang="en"><i aria-hidden="true"></i> 02 &nbsp;/&nbsp; PRACTICE LINKS</p>
+          <h2 id="links-title">바로 연습하기</h2>
+          <p>예시로 비교 방법을 익힌 뒤, 직접 찍어 둔 안무 영상 두 개로 시도해 보세요.</p>
+        </div>
+        <ul class="kit-links">
+          <li><a href="./index.html#demo"><span class="kit-code" aria-hidden="true">01</span><span><small lang="en">BRAND SITE</small>이 사이트에서 예시 비교</span><svg aria-hidden="true"><use href="./assets/ui.svg#arrow"/></svg></a></li>
+          <li><a href="https://looptake-studio.k2aizer.chatgpt.site/#demo"><span class="kit-code" aria-hidden="true">02</span><span><small lang="en">CHATGPT SITES</small>스튜디오에서 예시 비교</span><svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a></li>
+          <li><a href="https://looptake-studio.k2aizer.chatgpt.site/#my-videos"><span class="kit-code" aria-hidden="true">03</span><span><small lang="en">CHATGPT SITES</small>스튜디오에서 내 영상 비교</span><svg aria-hidden="true"><use href="./assets/ui.svg#north-east"/></svg></a></li>
         </ul>
       </div>
     </section>
-
-    <section class="share-send wrap" aria-labelledby="send-title">
-      <div><p class="eyebrow"><span aria-hidden="true">02</span><b lang="en">PASS IT ON</b></p><h2 id="send-title">친구에게 보내기</h2>
-        <p>QR과 체험 링크를 함께 보내려면 이 페이지 주소를 공유하세요.</p>
-        <a class="share-address" href="https://universenet.github.io/looptake-brand/share.html">https://universenet.github.io/looptake-brand/share.html</a>
-      </div>
-      <div class="share-send-actions">
-        <button class="btn btn-dark" type="button" hidden data-copy-hub>페이지 링크 복사</button>
-        <button class="btn btn-outline" type="button" hidden data-share-qr>QR 이미지 공유</button>
-        <p class="share-status" role="status" aria-live="polite" data-share-status></p>
-      </div>
-    </section>
   </main>
-  <footer class="site-footer share-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="./" aria-label="LoopTake 홈"><svg class="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><use href="./assets/ui.svg#mark"/></svg>LoopTake</a><span lang="en">by VERA Studio</span></div><div class="footer-links"><a href="./">브랜드 홈</a><a href="./features.html">기능 소개</a><a href="#top">맨 위로 ↑</a></div></div></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="./index.html" aria-label="LoopTake 홈"><svg class="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><use href="./assets/ui.svg#mark"/></svg>LoopTake</a><span lang="en">by VERA Studio</span></div><div class="footer-links"><a href="./index.html">브랜드 홈</a><a href="./features.html">기능 가이드</a><a href="#top">맨 위로 ↑</a></div></div></footer>
 </body>
 </html>

@@ -1,51 +1,63 @@
 (() => {
-  const status = document.querySelector("[data-share-status]");
-  const copy = document.querySelector("[data-copy-hub]");
-  const share = document.querySelector("[data-share-qr]");
-  const hub = document.querySelector('link[rel="canonical"]')?.href;
-  if (!status) return;
+  const demoLink = document.querySelector("[data-qr-target]");
+  const canonical = document.querySelector('link[rel="canonical"]');
+  const inviteButton = document.querySelector("[data-copy-invite]");
+  const copyButton = document.querySelector("[data-copy-hub]");
+  const shareButton = document.querySelector("[data-share-qr]");
+  const inviteStatus = document.querySelector("[data-invite-status]");
+  const kitStatus = document.querySelector("[data-share-status]");
+  const en = () => document.documentElement.lang === "en";
+  const msg = (ko, english) => en() ? english : ko;
 
-  if (copy && hub) {
-    copy.hidden = false;
-    copy.addEventListener("click", async () => {
-      if (navigator.clipboard?.writeText) {
-        try {
-          await navigator.clipboard.writeText(hub);
-          status.textContent = "공유 페이지 링크를 복사했어요.";
-          return;
-        } catch { /* Browsers may deny clipboard access in embedded tabs. */ }
-      }
-      const field = document.createElement("input");
-      field.type = "url";
+  async function copyText(text, status, confirmation) {
+    try {
+      await navigator.clipboard.writeText(text);
+      status.textContent = confirmation;
+    } catch {
+      // Local files and embedded browsers may deny clipboard access.
+      const field = document.createElement("textarea");
       field.readOnly = true;
-      field.value = hub;
-      field.setAttribute("aria-label", "복사할 공유 페이지 주소");
-      status.replaceChildren("아래 주소를 선택해 복사해 주세요. ", field);
+      field.rows = text.includes("\n") ? 4 : 2;
+      field.value = text;
+      field.setAttribute("aria-label", msg("복사할 내용", "Text to copy"));
+      status.replaceChildren(msg("아래 내용을 선택해 복사해 주세요.", "Select and copy the text below."), field);
       field.focus();
       field.select();
-      field.setSelectionRange(0, hub.length);
+    }
+  }
+
+  if (inviteButton && inviteStatus && demoLink) {
+    inviteButton.hidden = false;
+    inviteButton.addEventListener("click", () => {
+      const invite = msg("이번 후렴, 같이 맞춰볼래? 같은 여덟 박자를 두 번 찍고 마지막 포즈를 비교해 보자!", "Want to practice the chorus together? Let's record the same eight counts twice and compare our final pose.");
+      copyText(invite + "\n" + demoLink.dataset.qrTarget, inviteStatus, msg("초대 문구와 체험 링크를 복사했어요.", "Invitation and demo link copied."));
     });
   }
 
-  // Prepare the file before the tap so the native share sheet opens within
-  // the user gesture, including on browsers with short activation windows.
-  async function prepareFileShare() {
-    if (!share || !navigator.share || !navigator.canShare || typeof File !== "function") return;
+  if (copyButton && kitStatus && canonical) {
+    copyButton.hidden = false;
+    copyButton.addEventListener("click", () => copyText(canonical.href, kitStatus, msg("이 공유 페이지의 링크를 복사했어요.", "Share page link copied.")));
+  }
+
+  // Prepare the file before a tap so the share sheet receives a user gesture.
+  async function enableFileShare() {
+    if (!shareButton || !kitStatus || !navigator.share || !navigator.canShare || typeof File !== "function") return;
     const name = "looptake-demo-qr.png";
-    const options = { type: "image/png" };
     const response = await fetch("./assets/" + name);
     if (!response.ok) return;
-    const file = new File([await response.blob()], name, options);
-    const payload = { files: [file] };
-    if (!file.size || !navigator.canShare(payload)) return;
-    share.hidden = false;
-    share.addEventListener("click", async () => {
+    const qr = new File([await response.blob()], name, { type: "image/png" });
+    const payload = { files: [qr] };
+    if (!qr.size || !navigator.canShare(payload)) return;
+    shareButton.hidden = false;
+    shareButton.addEventListener("click", async () => {
       try {
         await navigator.share(payload);
       } catch (error) {
-        if (error.name !== "AbortError") status.textContent = "공유 창을 열 수 없어요. PNG를 저장한 뒤 공유해 주세요.";
+        if (error.name !== "AbortError") {
+          kitStatus.textContent = msg("공유 창을 열 수 없어요. PNG를 저장해 보내 주세요.", "Sharing is unavailable. Download the PNG and send it instead.");
+        }
       }
     });
   }
-  prepareFileShare().catch(() => { /* The download links remain available. */ });
+  enableFileShare().catch(() => { /* QR downloads remain available. */ });
 })();
