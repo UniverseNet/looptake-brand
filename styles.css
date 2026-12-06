@@ -57,6 +57,7 @@ svg { display: block; }
 .hero-actions { display: flex; align-items: center; gap: clamp(16px, 1.85vw, 28px); flex-wrap: wrap; margin-top: clamp(21px, 2.15vw, 35px); }
 .quiet-link { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: .9rem; font-weight: 680; letter-spacing: -.03em; }
 .quiet-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.demo-share { margin-top: 8px; }
 .privacy-note { display: flex; align-items: center; gap: 6px; margin-top: 16px; color: #5c655d; font-size: .78rem; }
 .privacy-note svg { width: 15px; height: 15px; flex: none; }
 .hero-figure { min-width: 0; }
