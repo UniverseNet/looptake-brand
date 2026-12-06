@@ -1,0 +1,141 @@
+.lt-demo {
+  padding-block: clamp(64px, 7.4vw, 112px);
+  background: #f1f1ea;
+  color: #17201e;
+  word-break: keep-all;
+}
+.lt-demo .lt-demo-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.22fr);
+  align-items: center;
+  gap: clamp(32px, 6.7vw, 100px);
+}
+.lt-demo-copy, .lt-demo-console { min-width: 0; }
+.lt-demo p, .lt-demo h2, .lt-demo h3 { margin: 0; }
+.lt-demo .lt-demo-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #46534d;
+  font: 700 11px/1.4 "SFMono-Regular", Consolas, monospace;
+  letter-spacing: .12em;
+}
+.lt-demo-kicker > span { padding-right: 9px; border-right: 1px solid #bdc3b8; color: #ac3d22; }
+.lt-demo h2 {
+  margin-block: 17px 18px;
+  font-size: clamp(2.35rem, 3.75vw, 3.85rem);
+  font-weight: 850;
+  letter-spacing: -.082em;
+  line-height: 1.13;
+}
+.lt-demo .lt-demo-intro {
+  max-width: 25em;
+  color: #47534d;
+  font-size: clamp(.96rem, 1.16vw, 1.08rem);
+  letter-spacing: -.035em;
+  line-height: 1.77;
+}
+.lt-demo fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
+.lt-demo .lt-demo-topics { margin-block: clamp(21px, 2.6vw, 38px) 12px; }
+.lt-demo-topics legend { margin-bottom: 9px; padding: 0; font-size: .84rem; line-height: 1.5; font-weight: 700; }
+.lt-demo-choices, .lt-demo-takes { display: flex; gap: 6px; }
+.lt-demo label { display: inline-flex; position: relative; cursor: pointer; }
+.lt-demo label input, .lt-demo-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+  border: 0;
+}
+.lt-demo-choices label > span, .lt-demo-takes label > span {
+  display: inline-flex; justify-content: center; align-items: center;
+  min-height: 44px; line-height: 1.2; font-size: .88rem; font-weight: 700;
+}
+.lt-demo-choices label > span {
+  min-width: 70px;
+  padding-inline: 18px;
+  border-radius: 100px;
+  border: 1px solid #aeb8af;
+  background: transparent;
+}
+.lt-demo-choices label input:checked + span { border-color: #23312b; background: #23312b; color: #f8f7f2; }
+.lt-demo label input:focus-visible + span { outline: 3px solid #a73517; outline-offset: 3px; }
+.lt-demo .lt-demo-disclaimer { font-size: .78rem; color: #5b665e; line-height: 1.6; }
+.lt-demo-console {
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid #283d37;
+  background: #192d29;
+  color: #faf8ed;
+}
+.lt-demo-bar {
+  display: flex; gap: 10px; align-items: center; justify-content: space-between;
+  padding: 15px clamp(14px, 2vw, 26px);
+}
+.lt-demo-session { display: flex; gap: 9px; align-items: center; }
+.lt-demo-session h3 { font-size: clamp(.85rem, 1.14vw, 1rem); line-height: 1.42; letter-spacing: -.035em; font-weight: 700; }
+.lt-demo-record-icon {
+  display: block; width: 14px; height: 14px; flex: 0 0 14px;
+  background: #ff8c65; border: 1px solid #ff8c65; border-radius: 50%;
+  box-shadow: inset 0 0 0 3px #192d29;
+}
+.lt-demo-stamp { color: #c4d0c7; white-space: nowrap; font: 500 .68rem/1.4 "SFMono-Regular", Consolas, monospace; letter-spacing: .1em; }
+.lt-demo-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-block: 1px solid #466057;
+  padding: clamp(9px, 1.4vw, 18px);
+  background-color: #29453e;
+  background-image: linear-gradient(to right, rgb(201 222 204 / 6%) 1px, transparent 1px), linear-gradient(to bottom, rgb(201 222 204 / 6%) 1px, transparent 1px);
+  background-position: center;
+  background-size: 30px 30px;
+}
+.lt-demo-art { display: block; width: 100%; max-height: clamp(170px, 19.5vw, 272px); overflow: visible; }
+.lt-demo-svg-label { fill: #d6e2d5; font: 500 12px "Apple SD Gothic Neo","Malgun Gothic",sans-serif; }
+.lt-demo-svg-chord { fill: #e2ebdf; font: 600 21px Consolas,monospace; }
+.lt-demo-corner { position: absolute; width: 10px; height: 10px; border-style: solid; border-color: #91a69c; pointer-events: none; }
+.lt-demo-corner-a { left: 12px; top: 12px; border-width: 1px 0 0 1px; }
+.lt-demo-corner-b { right: 12px; top: 12px; border-width: 1px 1px 0 0; }
+.lt-demo-corner-c { left: 12px; bottom: 12px; border-width: 0 0 1px 1px; }
+.lt-demo-corner-d { right: 12px; bottom: 12px; border-width: 0 1px 1px 0; }
+.lt-demo-controls { padding: 16px clamp(14px, 2vw, 26px) 19px; }
+.lt-demo-takes { display: inline-flex; gap: 3px; padding: 3px; background: #11231f; border: 1px solid #486057; border-radius: 9px; }
+.lt-demo-takes label > span { min-width: 104px; gap: 8px; padding: 0 13px; border-radius: 5px; color: #ccd6ce; }
+.lt-demo-takes i { font: 500 .72rem/1 "SFMono-Regular", Consolas, monospace; }
+.lt-demo-takes label input:checked + span { background: #f1f0e3; color: #1f312b; }
+.lt-demo-takes label input:focus-visible + span { outline-color: #ffac82; }
+.lt-demo .lt-demo-caption { margin-top: 11px; color: #cbd7ce; font-size: .89rem; line-height: 1.65; letter-spacing: -.025em; }
+.lt-demo [hidden] { display: none !important; }
+/* Native radio selection keeps the whole illustration usable without scripts. */
+.lt-demo:has(input[name="lt-topic"][value="dance"]:checked) [data-lt-topic="guitar"],
+.lt-demo:has(input[name="lt-topic"][value="guitar"]:checked) [data-lt-topic="dance"],
+.lt-demo:has(input[name="lt-take"][value="first"]:checked) [data-lt-take="next"],
+.lt-demo:has(input[name="lt-take"][value="next"]:checked) [data-lt-take="first"] { display: none; }
+@media (hover: hover) {
+  .lt-demo-choices label:hover input:not(:checked) + span { border-color: #23312b; background: #e3e6dc; }
+  .lt-demo-takes label:hover input:not(:checked) + span { color: white; background: #2c433b; }
+}
+@media (max-width: 800px) {
+  .lt-demo .lt-demo-layout { grid-template-columns: minmax(0, 1fr); gap: 21px; }
+  .lt-demo .lt-demo-intro { max-width: 33em; }
+  .lt-demo h2 { margin-block: 12px 13px; }
+  .lt-demo .lt-demo-topics { margin-block: 19px 8px; }
+  .lt-demo-art { max-height: 250px; }
+}
+@media (max-width: 400px) {
+  .lt-demo { padding-block: 55px; }
+  .lt-demo h2 { font-size: clamp(1.96rem, 8.7vw, 2.2rem); }
+  .lt-demo-bar { padding: 13px 12px; }
+  .lt-demo-takes { display: flex; }
+  .lt-demo-takes label { flex: 1; }
+  .lt-demo-takes label > span { min-width: 0; width: 100%; }
+}
+@media (forced-colors: active) {
+  .lt-demo label input:checked + span { outline: 2px solid Highlight; outline-offset: -3px; }
+}
