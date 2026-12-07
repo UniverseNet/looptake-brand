@@ -18,7 +18,6 @@
     "맨 위로 ↑": "Back to top ↑",
     "출시 안내": "Launch info",
     "QR · 체험 링크": "QR & links",
-    "AI 생성 연출 이미지": "AI-generated editorial image",
     "같은 두 마디,": "Same two bars.",
     "달라진 코드 전환.": "A different chord change.",
     // Home, sessions and sample comparison.
@@ -95,7 +94,6 @@
     "내가 고른 영상은 이 기기에서만 재생돼요. 친구에게 링크나 QR을 보내면 친구는 예시 화면을 보게 돼요. 내 영상은 함께 전송되지 않아요.": "Your videos play only on this device. When you send a link or QR code, your friend sees the demo. Your clips stay with you.",
     "지금 앱을 설치할 수 있나요?": "Can I install the app yet?",
     "앱은 아직 설치할 수 없어요. 그동안 이 사이트에서 안무 예시를 보거나, 휴대폰에 있는 연습 영상 두 개를 열어 비교해 보세요.": "The app isn’t available to install yet. For now, try the dance demo here or open two practice videos from your phone to compare them.",
-    "캠페인 사진은 AI로 제작했습니다. 안무 비교 예시는 실제 촬영 영상에서 가져왔습니다.": "Campaign images are AI-generated. The dance demo uses frames from a video of a real dancer.",
     // Practice guide.
     "앱에서 준비 중인 기능": "Coming to the app",
     "K-POP 후렴 여덟 박자를 두 번 찍어 보세요. 혼자서는 손목 높이를, 친구와는 엔딩 포즈를, 크루와는 발을 딛는 박자를 맞춰 봐요.": "Film eight counts of a K-pop chorus twice. Check your wrist height, match a final pose with a friend, or land a step in time with your crew.",
