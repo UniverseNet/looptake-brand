@@ -111,7 +111,5 @@ img{max-width:100%}
 .culture-note{padding-block:clamp(48px,5.4vw,90px);background:#23251e;color:#f6f6ed}
 .culture-inner{display:grid;grid-template-columns:.8fr 1.22fr;align-items:center;gap:clamp(32px,6.7vw,100px)}
 .culture-heading .eyebrow{color:var(--lime)}.culture-heading h2{font-size:clamp(2rem,3.1vw,3.5rem);line-height:1.2;letter-spacing:-.07em;margin-top:16px}
-.culture-text>p{max-width:43em;line-height:1.9;font-size:1rem;color:#dadccf;letter-spacing:-.027em}
-.culture-links{display:flex;gap:22px;flex-wrap:wrap;margin-top:17px}.culture-links a{padding:6px 0;border-bottom:1px solid #829048;color:var(--lime);font-size:.85rem;font-weight:700}
-.culture-links span{margin-left:4px}.culture-links a:hover{color:white}
+.culture-text{max-width:43em;line-height:1.9;font-size:1rem;color:#dadccf;letter-spacing:-.027em}
 @media(max-width:720px){.culture-inner{grid-template-columns:1fr;gap:20px}}
