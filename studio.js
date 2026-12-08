@@ -12,8 +12,8 @@
   function change(step) {
     i = (i + slides.length + step) % slides.length;
     const s = slides[i], image = get("hero-photo");
-    image.srcset = "./assets/" + s.img + "-small.webp 860w, ./assets/" + s.img + ".webp " + s.w + "w";
-    image.src = "./assets/" + s.img + ".webp";
+    image.srcset = "./assets/" + s.img + "-small.webp?v=rehearsal3 860w, ./assets/" + s.img + ".webp?v=rehearsal3 " + s.w + "w";
+    image.src = "./assets/" + s.img + ".webp?v=rehearsal3";
     image.alt = s.alt;
     get("headline-top").textContent = s.head[0];
     get("headline-bottom").textContent = s.head[1];
