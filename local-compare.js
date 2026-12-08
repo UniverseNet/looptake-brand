@@ -69,6 +69,8 @@
     if (playing) play.textContent = "함께 재생";
     playing = false;
     videos.forEach(video => video.pause());
+    // Freeze both takes at the same instant, even between native timeupdate events.
+    if (mode === "both") seekPair(position());
   }
   function moveTo(video, at) {
     const target = Math.max(0, Math.min(at, duration(video)));
