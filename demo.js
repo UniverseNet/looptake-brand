@@ -5,14 +5,12 @@
   const announcement = demo.querySelector("[data-lt-announcement]");
   const selected = name => demo.querySelector('input[name="' + name + '"]:checked').value;
   const selectTake = value => { demo.querySelector('input[name="lt-take"][value="' + value + '"]').checked = true; };
-  const saved = { dance: "both", guitar: "first" };
+  const saved = { dance: "both", guitar: "both" };
   let previousTopic = selected("lt-topic");
-  if (previousTopic === "dance") selectTake("both");
 
   function update(announce) {
     const topic = selected("lt-topic");
     if (topic !== previousTopic) selectTake(saved[topic]);
-    if (topic === "guitar" && selected("lt-take") === "both") selectTake("first");
     const take = selected("lt-take");
     saved[topic] = take;
     previousTopic = topic;
@@ -25,8 +23,8 @@
       // SVG elements have no native hidden property.
       node.toggleAttribute("hidden", !show);
     }
-    for (const figure of demo.querySelectorAll("[data-photo-take]")) {
-      figure.hidden = take !== "both" && figure.dataset.photoTake !== take;
+    for (const figure of demo.querySelectorAll("[data-frame-take]")) {
+      figure.hidden = take !== "both" && figure.dataset.frameTake !== take;
     }
     if (announce) {
       const title = demo.querySelector('h3[data-lt-topic="' + topic + '"]').textContent;
