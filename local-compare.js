@@ -19,6 +19,7 @@
   const time = panel.querySelector("[data-lc-time]");
   const labels = ["첫 기록", "다음 기록"];
   const records = [null, null];
+  const candidates = [null, null];
   const emptyMessage = status.textContent;
   const pairMessage = "두 영상을 나란히 열었어요. 짧은 영상이 끝날 때까지 함께 재생하며, 소리는 첫 기록에서 나와요.";
   let mode = null; // null, 0, 1, or "both"
@@ -128,9 +129,21 @@
       URL.revokeObjectURL(record.url);
     }
   }
+  function cancelCandidate(i, keepVideo = false) {
+    const draft = candidates[i];
+    if (!draft) return;
+    candidates[i] = null;
+    draft.stop();
+    if (!keepVideo) {
+      draft.video.removeAttribute("src");
+      draft.video.load();
+      URL.revokeObjectURL(draft.url);
+    }
+  }
   function clearAll() {
     show(null);
     inputs.forEach((input, i) => {
+      cancelCandidate(i);
       forget(i);
       input.value = "";
     });
@@ -143,40 +156,75 @@
     refresh();
   }
   function rejectFile(i, reason) {
-    removeTake(i);
     inputs[i].value = "";
     status.textContent = labels[i] + "을 열 수 없어요. " + reason;
   }
 
   inputs.forEach((input, i) => {
-    const video = videos[i];
     input.addEventListener("change", () => {
       const file = input.files?.[0];
       if (!file) return;
+      cancelCandidate(i);
       if (!file.size || (file.type && !file.type.startsWith("video/") && file.type !== "application/octet-stream")) {
         rejectFile(i, "재생할 수 있는 영상 파일을 다시 골라 주세요.");
         return;
       }
-      removeTake(i);
+      let url;
       try {
-        records[i] = { name: file.name, url: URL.createObjectURL(file), ready: false };
-        video.src = records[i].url;
-        refresh();
+        url = URL.createObjectURL(file);
       } catch {
         rejectFile(i, "파일을 다시 선택해 주세요.");
-      }
-    });
-    video.addEventListener("loadedmetadata", () => {
-      if (!records[i] || video.currentSrc !== records[i].url) return;
-      if (!video.videoWidth) {
-        rejectFile(i, "화면이 있는 영상 파일을 골라 주세요.");
         return;
       }
-      records[i].ready = true;
-      show(ready(1 - i) ? "both" : i);
+      // Wait for a decoded frame offscreen so a bad selection cannot replace a working take.
+      const video = videos[i].cloneNode(false);
+      video.removeAttribute("src");
+      video.preload = "auto";
+      const cannotPlay = "이 브라우저에서 재생할 수 있는 다른 영상을 골라 주세요.";
+      const draft = { url, video, stop };
+      let timer;
+      function stop() {
+        clearTimeout(timer);
+        video.removeEventListener("loadedmetadata", metadata);
+        video.removeEventListener("loadeddata", commit);
+        video.removeEventListener("error", fail);
+      }
+      function fail(reason = cannotPlay) {
+        if (candidates[i] !== draft) return;
+        cancelCandidate(i);
+        rejectFile(i, typeof reason === "string" ? reason : cannotPlay);
+      }
+      function metadata() {
+        if (!video.videoWidth) fail("화면이 있는 영상 파일을 골라 주세요.");
+      }
+      function commit() {
+        if (candidates[i] !== draft) return;
+        if (!panel.open) { cancelCandidate(i); return; }
+        if (!video.videoWidth) { metadata(); return; }
+        const at = position();
+        const previousVideo = videos[i];
+        cancelCandidate(i, true);
+        removeTake(i);
+        previousVideo.replaceWith(video);
+        videos[i] = video;
+        video.preload = "metadata";
+        records[i] = { name: file.name, url, ready: true };
+        bindVideo(video, i);
+        show(ready(1 - i) ? "both" : i, at);
+      }
+      candidates[i] = draft;
+      video.addEventListener("loadedmetadata", metadata);
+      video.addEventListener("loadeddata", commit);
+      video.addEventListener("error", fail);
+      timer = setTimeout(fail, 15000);
+      video.src = url;
     });
+  });
+
+  function bindVideo(video, i) {
     video.addEventListener("error", () => {
-      if (video.error && records[i] && video.currentSrc === records[i].url) {
+      if (videos[i] === video && video.error && records[i] && video.currentSrc === records[i].url) {
+        removeTake(i);
         rejectFile(i, "이 브라우저에서 재생할 수 있는 다른 영상을 골라 주세요.");
       }
     });
@@ -191,7 +239,9 @@
     });
     video.addEventListener("durationchange", updateClock);
     video.addEventListener("progress", updateClock);
-  });
+    if (i === 0) video.addEventListener("timeupdate", syncPair);
+  }
+  videos.forEach(bindVideo);
 
   buttons.forEach(button => {
     button.addEventListener("click", () => {
@@ -218,14 +268,14 @@
     }
   });
   seek.addEventListener("input", () => { if (mode === "both") seekPair(Number(seek.value)); });
-  videos[0].addEventListener("timeupdate", () => {
+  function syncPair() {
     if (mode !== "both") return;
     const [first, second] = videos;
     if (playing && !first.seeking && !second.seeking && !second.ended && Math.abs(first.currentTime - second.currentTime) > 0.12) {
       moveTo(second, first.currentTime);
     }
     updateClock();
-  });
+  }
 
   panel.addEventListener("toggle", () => { if (!panel.open) clearAll(); });
   document.addEventListener("visibilitychange", () => { if (document.hidden) pauseAll(); });
