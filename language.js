@@ -6,6 +6,9 @@
   if (!button) return;
 
   const copy = {
+    "예시로 비교하기": "Compare sample takes",
+    "내 영상 두 개 비교하기": "Compare my own videos",
+    "가입 없이 체험할 수 있어요. 이 체험에서 고른 영상은 서버에 보내지 않아요.": "No sign-up. Videos you choose in this demo are never sent to a server.",
     // Navigation and shared interface.
     "본문으로 건너뛰기": "Skip to content",
     "LoopTake 홈": "LoopTake home",
